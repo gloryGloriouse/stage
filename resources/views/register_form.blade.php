@@ -1,6 +1,6 @@
 <form method="POST" action="{{url('register')}}">
     @csrf
-
+    <h1>Register</h1>
     <label>First name</label>
     <input type="text" name="first_name">
 

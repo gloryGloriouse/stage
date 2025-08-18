@@ -9,6 +9,7 @@
 @endif
 <form method="POST" action="{{url('posts')}}">
     @csrf
+    <h1>Create a Post</h1>
     <label>Title</label>
     <input type="text" name="title">
 
