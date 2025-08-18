@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\DB;
 use App\Models\Post;
 use App\Models\Profile;
 use App\Models\User;
+use Illuminate\Support\Facades\storage;
 
 class TestController extends Controller
 {
@@ -54,6 +55,8 @@ class TestController extends Controller
             'title' => $request->title,
             'body' => $request->body
         ]);*/
+
+        storage::disk('local')->put('example.txt','Mon contents de text');
         
         $post = new Post();
         $post->title = $request->title;

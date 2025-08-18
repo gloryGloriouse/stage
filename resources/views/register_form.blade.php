@@ -1,4 +1,5 @@
-<form method="POST" action="{{url('register')}}">
+<h1>Register</h1>
+<form method="POST" action="{{url('register')}}" enctype="multipart/form-data">
     @csrf
 
     <label>First name</label>
@@ -13,6 +14,6 @@
     <label>Password</label>
     <input type="text" name="password">
 
-    <button type="submit">Submit</button>
+    <button type="submit" class="bg-green-500" >Submit</button>
 
 </form>

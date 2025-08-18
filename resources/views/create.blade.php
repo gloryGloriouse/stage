@@ -7,13 +7,17 @@
         </ul>
     </div>   
 @endif
-<form method="POST" action="{{url('posts')}}">
+<form method="POST" action="{{url('posts')}}" enctype="multipart/form-data">
     @csrf
     <label>Title</label>
-    <input type="text" name="title">
+    <input type="text" name="title"><br/><br/>
 
     <label for="">Body</label>
-    <input type="text" name="body">
+    <input type="text" name="body"><br/><br/>
+
+    <label>Choose a profile Picture</label>
+    <input type="file" id="avatar" name="avatar" 
+     accept="image/png, image/jpeg"><br/><br/>
 
     <button type="submit">Submit</button>
 
