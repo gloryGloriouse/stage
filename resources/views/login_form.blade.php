@@ -1,5 +1,5 @@
 <form method="POST" action="{{url('login')}}">
-    @csrf
+    @csrf<h1>Login</h1>
     <label>Email</label>
     <input type="text" name="email">
 

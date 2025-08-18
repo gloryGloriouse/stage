@@ -10,7 +10,7 @@
 <form method="POST" action="{{url('posts')}}" enctype="multipart/form-data">
     @csrf
 
-    <h2>Creer un Post</h2>
+    <h2>Create a Post</h2>
     <label>Title</label>
     <input type="text" name="title"><br/><br/>
 

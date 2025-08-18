@@ -1,7 +1,7 @@
 <h1>Register</h1>
 <form method="POST" action="{{url('register')}}" enctype="multipart/form-data">
     @csrf
-
+    <h1>Register</h1>
     <label>First name</label>
     <input type="text" name="first_name">
 
