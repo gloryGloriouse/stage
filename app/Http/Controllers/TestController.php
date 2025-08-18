@@ -22,6 +22,7 @@ class TestController extends Controller
         $post->body = $request->body;
 
         $user->posts()->save($post);
+
         /*$profile = Profile::find(2);
         $user = $profile->user;igle loading
         $user = User::with('profile')->find(1);
@@ -55,8 +56,6 @@ class TestController extends Controller
             'title' => $request->title,
             'body' => $request->body
         ]);*/
-
-        storage::disk('local')->put('example.txt','Mon contents de text');
         
         $post = new Post();
         $post->title = $request->title;

@@ -9,16 +9,13 @@
 @endif
 <form method="POST" action="{{url('posts')}}" enctype="multipart/form-data">
     @csrf
+
+    <h2>Creer un Post</h2>
     <label>Title</label>
     <input type="text" name="title"><br/><br/>
 
-    <label for="">Body</label>
+    <label>Body</label>
     <input type="text" name="body"><br/><br/>
 
-    <label>Choose a profile Picture</label>
-    <input type="file" id="avatar" name="avatar" 
-     accept="image/png, image/jpeg"><br/><br/>
-
     <button type="submit">Submit</button>
-
 </form>
